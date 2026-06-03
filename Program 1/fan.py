@@ -19,4 +19,23 @@ class Fan:
         else:
             print("Invalid speed level.")   
     
-    def
+    def is_on(self):
+        return self.__on
+    
+    def set_on(self, on_state):
+        if isinstance(on_state, bool):
+            self.__on = on_state
+
+    def get_color(self):
+        return self.__color 
+    
+    def set_color(self, color):
+        self.__color = color
+
+    def display_fan_properties(self, name):
+        print(f"--- {name} Properties ---")
+        print(f"Speed:  {self.get_speed()}")
+        print(f"Radius: {self.get_radius()}")
+        print(f"Color:  {self.get_color()}")
+        print(f"Status: {'ON' if self.is_on() else 'OFF'}")
+        print("-" * 25)
