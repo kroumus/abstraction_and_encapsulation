@@ -26,6 +26,15 @@ class Fan:
         if isinstance(on_state, bool):
             self.__on = on_state
 
+    def get_radius(self):
+        return self.__radius
+    
+    def set_radius(self, radius):
+        if radius > 0:
+            self.__radius = float(radius)
+        else:
+            print("Radius must be greater than 0.")
+
     def get_color(self):
         return self.__color 
     
