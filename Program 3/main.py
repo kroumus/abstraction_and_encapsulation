@@ -18,9 +18,9 @@ def main():
     my_pet.set_age(age_input)
     
     print("\nRetrieving your pet's data")
-    print(f"Pet's name: {my_pet.get_name}")
-    print(f"Pet type: {my_pet.get_animal_type}")
-    print(f"Pet's age: {my_pet.get_age}")
+    print(f"Pet's name: {my_pet.get_name()}")
+    print(f"Pet type: {my_pet.get_animal_type()}")
+    print(f"Pet's age: {my_pet.get_age()}")
 
 if __name__ == "__main__":
     main()
