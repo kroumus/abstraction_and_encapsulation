@@ -4,4 +4,14 @@ class Car:
         self.__make = make
         self.__speed = 0 
 
-    def
+    def accelerate(self):
+        self.__speed += 5
+
+    def brake(self):
+        self.__speed -= 5
+        if self.__speed < 0:
+            self.__speed = 0
+
+    def get_speed(self) -> int:
+        return self.__speed
+    
